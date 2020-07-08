@@ -1,3 +1,10 @@
 Found all the How-to pages here:
 
+
+1. Import the InteractML Unity Package
+2. Set up an InteractML System and create an InteractML Graph
 [3. Import a GameObject into an InteractML graph](https://github.com/Interactml/iml-unity/wiki/Import-a-GameObject-into-an-InteractML-graph)
+4. Extract a Feature from a GameObject
+5. Record Training Examples
+6. Train and Run a Model
+7. Input and Output Data From a Script
