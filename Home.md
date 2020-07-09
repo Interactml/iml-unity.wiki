@@ -13,4 +13,6 @@ Found all the How-to pages here:
 
 [6. Train and Run a Model](https://github.com/Interactml/iml-unity/wiki/6.-Train-and-Run-a-Model)
 
-[7. Input and Output Data From a Script](https://github.com/Interactml/iml-unity/wiki/7.-Input-and-Output-Data-From-a-Script)
+[7. Import a Script into an InteractML Graph and Pull Data from Graph](https://github.com/Interactml/iml-unity/wiki/7.-Input-and-Output-Data-From-a-Script)
+
+[8. Send Data into an IML Graph from a Script](https://github.com/Interactml/iml-unity/wiki/8.-Send-Data-into-an-IML-Graph-from-a-Script)
