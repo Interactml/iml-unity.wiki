@@ -17,4 +17,6 @@ Found all the How-to pages here:
 
 [8. Send Data into an IML Graph from a Script](https://github.com/Interactml/iml-unity/wiki/8.-Send-Data-into-an-IML-Graph-from-a-Script)
 
+[9. Importing your Training and Model Data into your Build](https://github.com/Interactml/iml-unity/wiki/9.-Importing-your-training-and-model-data-into-your-build)
+
 [Fixing Error DllNotFoundException: RapilibPlugin](https://github.com/Interactml/iml-unity/wiki/Fixing-Error-DllNotFoundException:-RapilibPlugin)
