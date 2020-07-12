@@ -16,3 +16,5 @@ Found all the How-to pages here:
 [7. Import a Script into an InteractML Graph and Pull Data from Graph](https://github.com/Interactml/iml-unity/wiki/7.-Import-a-Script-into-an-InteractML-Graph-and-Pull-Data-from-Graph)
 
 [8. Send Data into an IML Graph from a Script](https://github.com/Interactml/iml-unity/wiki/8.-Send-Data-into-an-IML-Graph-from-a-Script)
+
+[Fixing Error DllNotFoundException: RapilibPlugin] (https://github.com/Interactml/iml-unity/wiki/Fixing-Error-DllNotFoundException:-RapilibPlugin)
