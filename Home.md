@@ -5,7 +5,7 @@ Found all the How-to pages here:
 
 [2. Set up an InteractML System and create an InteractML Graph](https://github.com/Interactml/iml-unity/wiki/2.-Set-up-an-InteractML-System-and-create-an-InteractML-Graph)
 
-[3. Import a GameObject into an InteractML graph](https://github.com/Interactml/iml-unity/wiki/Import-a-GameObject-into-an-InteractML-graph)
+[3. Import a GameObject into an InteractML graph](https://github.com/Interactml/iml-unity/wiki/3.-Import-a-GameObject-into-an-InteractML-graph)
 
 [4. Extract a Feature from a GameObject](https://github.com/Interactml/iml-unity/wiki/4.-Extract-a-Feature-from-a-GameObject)
 
