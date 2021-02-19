@@ -8,5 +8,4 @@ These diagrams will show the corresponding controller buttons to the options ava
 
 ![](https://drive.google.com/uc?export=view&id=1Xy2SqSxXlkqpcrBOa2HWqe5HyqkvY4Vr)
 
-
-![](https://drive.google.com/uc?export=view&id=1913oZeBZPBNiUuk8gu3ZSbLBA2l_VQtG)
+![Quest Controller Diagram](https://drive.google.com/uc?export=view&id=19VLqBgeb3K0RvVWBmta78d9mpKru1kOL)
